@@ -3,7 +3,7 @@ Here you will find all the information you need in order tu use Basic
 
 ***
 **Table of content**
-- [Installation](www.google.it)
+- [Installation](https://github.com/Asintotoo/Basic/wiki/Installation/)
 - Initialization
 - Options
 - Menus
