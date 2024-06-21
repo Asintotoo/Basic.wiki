@@ -66,4 +66,17 @@ Here you will find how to include Basic in your Java Plugin in order to use all 
 </build>
 ```
 
-**Grandle version coming soon..**
+**How to include with Gradle**
+```xml
+dependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+	repositories {
+		mavenCentral()
+		maven { url 'https://jitpack.io' }
+	}
+}
+
+dependencies {
+	       implementation 'com.github.Asintotoo:Basic:Tag'
+}
+```
