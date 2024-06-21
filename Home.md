@@ -11,3 +11,5 @@ Here you will find all the information you need in order tu use Basic
 - [Regions](https://github.com/Asintotoo/Basic/wiki/Regions/)
 - [Holograms](https://github.com/Asintotoo/Basic/wiki/Holograms/)
 - [Automatic Data Saving](https://github.com/Asintotoo/Basic/wiki/Automatic-Data-Saving/)
+
+**Note**: The wiki is still under development!
