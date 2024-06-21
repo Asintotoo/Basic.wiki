@@ -77,6 +77,9 @@ dependencyResolutionManagement {
 }
 
 dependencies {
-	       implementation 'com.github.Asintotoo:Basic:Tag'
+	       implementation 'com.github.Asintotoo:Basic:LATEST'
 }
 ```
+**Note**: Replace "LATEST" with the latest release version avaiable [here](https://github.com/Asintotoo/Basic/releases)
+
+[![](https://jitpack.io/v/Asintotoo/Basic.svg)](https://jitpack.io/#Asintotoo/Basic)
