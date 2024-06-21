@@ -2,6 +2,8 @@
 Here you will find how to use Basic's ItemCreator
 
 ***
+You can create a custom item as following:
+
 ```java
 ItemCreator item = new ItemCreator(Material.DIAMOND_SWORD); // Create a new ItemCreator of a Diamond Sword
 item.setName(ChatColor.RED + "Fire Diamond Sword"); // Set the display name of the item
