@@ -8,7 +8,7 @@ There are 2 data structures that you need to understand in order to create menus
 
 **Buttons**
 
-Buttons are items you can insert in the menu, they can instantiated using an *ItemStack*, a *Material* or an [ItemCreator](https://github.com/Asintotoo/Basic/wiki/ItemCreator/) and a *ButtonType*. There are 4 Button types:
+Buttons are items you can insert in the menu, they can instantiated using an *ItemStack*, a *Material* or an [ItemCreator](https://github.com/Asintotoo/Basic/wiki/Item Creation/) and a *ButtonType*. There are 4 Button types:
 - LOCKED -> The item cannot be moved outside or inside the menu
 - UNLOCKED -> The item can be moved like a normal item inside a chest
 - CLOSE -> It will close the menu when clicked
