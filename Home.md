@@ -7,7 +7,7 @@ Here you will find all the information you need in order tu use Basic
 - [Initialization](https://github.com/Asintotoo/Basic/wiki/Initialization/)
 - [Options](https://github.com/Asintotoo/Basic/wiki/Options/)
 - [Menus](https://github.com/Asintotoo/Basic/wiki/Menus/)
-- [Item Creation](https://github.com/Asintotoo/Basic/Item-Creation/)
+- [Item Creation](https://github.com/Asintotoo/Basic/wiki/Item-Creation/)
 - [Regions](https://github.com/Asintotoo/Basic/wiki/Regions/)
 - [Holograms](https://github.com/Asintotoo/Basic/wiki/Holograms/)
 - [Automatic Data Saving](https://github.com/Asintotoo/Basic/wiki/Automatic-Data-Saving/)
