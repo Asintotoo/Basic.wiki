@@ -42,7 +42,7 @@ There are some methods you can use:
 **Note**: You can return **NO_COMPLETION** to return and empty completion when tab compliting, or you can return **PLAYER_LIST** to return the player list
 
 ## Annotated Command
-Here you will find how to simply one-parameter command
+Here you will find how to simply create a one-parameter command
 
 ***
 You can create this type of custom command as following:
