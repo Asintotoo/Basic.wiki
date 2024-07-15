@@ -29,4 +29,4 @@ ItemStack finalItem = new ItemCreator(Material.DIAMOND_SWORD)
 
 **Note**: Those are NOT all the avaible methods for ItemCreator!
 
-**Note**: You can also use the static method _ItemCreator.of(Material)_ to start an item creation!
+**Note**: You can also use the static method **ItemCreator.of(Material)** to start an item creation!
