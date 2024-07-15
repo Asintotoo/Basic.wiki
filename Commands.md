@@ -41,7 +41,7 @@ There are some methods you can use:
 
 **Note**: You can return **NO_COMPLETION** to return and empty completion when tab compliting, or you can return **PLAYER_LIST** to return the player list
 
-## Annotate Command
+## Annotated Command
 Here you will find how to simply one-parameter command
 
 ***
