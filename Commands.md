@@ -41,6 +41,39 @@ There are some methods you can use:
 
 **Note**: You can return **NO_COMPLETION** to return and empty completion when tab compliting, or you can return **PLAYER_LIST** to return the player list
 
+## Annotate Command
+Here you will find how to simply one-parameter command
+
+***
+You can create this type of custom command as following:
+
+```java
+public class YourCommand extends AnnotatedCommand {
+
+    public YourCommand () {
+        super("command_name"); // Specify here the name of the command (Ex. if you want to create a /hello command, type "hello")
+    }
+
+    @Parameter(value = "your_parameter_2", requiredPlayer = true|false)
+    public void onParam1() {
+        sendMessage("&bParameter 1")
+    }
+
+    @Parameter(value = "your_parameter_2", requiredPlayer = true|false)
+    public void onParam2() {
+        sendMessage("&bParameter 2")
+    }
+}
+```
+
+Simply specify the parameter you want in the **Parameter** annotation and if the sender must be a player to execute that subcommand.
+
+Basic will handle tab completion and usage message generation (this can be modified with setUsage(String)).
+
+The method corrisponding to the given parameter will be automatically executed without the need of using onCommand().
+
+You can change the not-a-player message by using **setNotAPlayerMessage(String)**
+
 ### Important Steps:
 Make sure to register the command in you **plugin.yml** file.
 Also register the command in your _onPluginEnable()_ or _onEnable()_ method by using the built-in method **registerCommand(new YourCommand())**. This method can also be used to register Non-Basic commands (the one you create implementing CommandExecutor)
