@@ -1,7 +1,35 @@
 ## Basic Initialization process
 You must follow the following steps in order to properly use Basic inside your plugin
-
 ***
+**Initialize the plugin**
+
+**NOTE:** Change "_extends JavaPlugin_" with "**_extends BasicPlugin_**"
+```java
+public final class YourPlugin extends BasicPlugin{
+    @Override
+    public void onPluginLoad() {
+
+        // all Basic's Options (see in the "Options" page)
+
+        // Your plugin loading logic
+    }
+
+    @Override
+    public void onPluginEnable() {
+        // Your plugin start up logic
+    }
+
+    @Override
+    public void onPluginDisable() {
+        // Your plugin disabling logic
+    }
+}
+```
+By using this Initialization method, _Basic.init()_ and _Basic.terminate()_ are automatically executed.
+
+
+### Alternative Method (NOT Reccomended)
+
 **Initialize the componets**
 ```java
 public final class YourPlugin extends JavaPlugin {
