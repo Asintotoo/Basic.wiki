@@ -1,6 +1,7 @@
 ## Basic Initialization process
 You must follow the following steps in order to properly use Basic inside your plugin
 ***
+### Primary Method (Reccomended)
 **Initialize the plugin**
 
 **NOTE:** Change "_extends JavaPlugin_" with "**_extends BasicPlugin_**"
