@@ -1,0 +1,50 @@
+## Basic Command
+Here you will find how to simply create Commands using Basic
+
+***
+You can create a custom command as following:
+
+```java
+public class YourCommand extends BasicCommand {
+
+    public YourCommand () {
+        super("command_name"); // Specify here the name of the command (Ex. if you want to create a /hello command, type "hello")
+    }
+
+    @Override
+    public void onCommand() {
+
+        // Command execution logic
+    }
+
+    @Override
+    public List<String> onTabComplete() {
+        
+       // Tab Completion logic
+    }
+}
+```
+
+There are some attributes you can use:
+- **sender**: The command sender (Player or Console)
+- **args**: the arguments of the commands
+
+There are some methods you can use:
+- **isPlayer()**: return "true" if the sender is a player
+- **getPlayer()**: return the sender casted to a player (if the sender is actually a player)
+- **printUsage()**: print the command usage (You can specify the command usage using _setUsage(String)_)
+- **getLabel()**: return the command name (or label)
+- **sendMessage(String)**: send a message to the sender
+- **sendMessage(Player, String)**: send a message to a given player
+- **getUsage()**: return the command usage string
+- **setUsage(String)**: set the command usage
+
+**Note**: You can return **NO_COMPLETION** to return and empty completion when tab compliting, or you can return **PLAYER_LIST** to return the player list
+
+### Important Steps:
+Make sure to register the command in you **plugin.yml** file.
+Also register the command in your _onPluginEnable()_ or _onEnable()_ method by using the built-in method **registerCommand(new YourCommand())**. This method can also be used to register Non-Basic commands (the one you create implementing CommandExecutor)
+```java
+registerCommand(new BasicTestCommand());  // Register a Basic based command
+registerCommand("external", new ExternalCommand(this));   // Register a Non Basic based command (the command name is required in this case)
+```
