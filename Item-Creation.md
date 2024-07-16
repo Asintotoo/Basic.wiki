@@ -30,3 +30,26 @@ ItemStack finalItem = new ItemCreator(Material.DIAMOND_SWORD)
 **Note**: Those are NOT all the avaible methods for ItemCreator!
 
 **Note**: You can also use the static method **ItemCreator.of(Material)** to start an item creation!
+
+## Potion Creation
+Here you will find how to create Custom Potion based on ItemCreator
+
+***
+You can create a custom potion as following:
+
+```java
+PotionItemCreator item = new PotionItemCreator(ItemCreator.of(Material.POTION)); // Create a new Potion Item Creator
+
+// You can set display name, lore and even more attribute in the ItemCreator you pass in the constructor.
+// TIP: First create a ItemCreator with all the attribute you need (ex. name, lore, CustomModelData...) then pass that ItemCreator in the constructor of the PotionItemCreator and now edit all the things related to the potion
+
+item.splash() // Set the potion to a splash potion
+item.lingering() // Set the potion to a lingering potion
+
+item.addPotionEffect(new PotionEffect(PotionEffectType.SPEED, 20 * 30, 1)) // Add Speed 2 for 30 seconds to the potion
+
+ItemStack finalItem = item.make(); // Convert the PotionItemCreator in an actual ItemStack
+item.give(player); // Give the item to the given player
+```
+
+**Note**: You can also use the static method **PotionItemCreator.of(ItemCreator)** to start a potion creation!
