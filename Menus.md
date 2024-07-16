@@ -40,17 +40,28 @@ public class TestMenu extends Menu {
         Button prev = new Button(Material.ARROW, ButtonType.PREVIUS);
         addButton(prev, 23);
 
-        addButton(new Button(new ItemCreator(Material.DIAMOND_SWORD).setGlowing()
-                .setName(ColorLib.setColors("&c/kill")).setLore("Click here to die").make()), 11);
+        addButton(new Button(new ItemCreator(Material.DIAMOND).setGlowing()
+                .setName(ColorLib.setColors("&c/give")).setLore("Click here to get something").make()), 15);
 
         setPrevMenu(new TestMenuPrev());
     }
 
     @Override
-    public void onClick(Player p, int slot) {
-        if(slot == 11) {
-            p.setHealth(0);
-            p.sendMessage(ColorLib.setColors("&cYou died"));
+    public void onClick(Player p, int slot, InventoryAction action) {
+
+           if (slot == 15) {
+              if (action == InventoryAction.PICKUP_ALL) {   // Left click action
+                  new ItemCreator(Material.DIAMOND).give(p);
+                  p.sendMessage(ColorLib.setColors("&bYou got 1 Diamond"));
+                  return;
+              } else if (action == InventoryAction.PICKUP_HALF) {    // Right click action
+                  new ItemCreator(Material.NETHERITE_INGOT).give(p);
+                  p.sendMessage(ColorLib.setColors("&bYou got 1 Netherite Ingot"));
+                  return;
+              } else {   // Everything else (such as Shift Click or Drop)
+                  p.sendMessage(ColorLib.setColors("&cYou got nothing lol"));
+              }
+
         }
     }
 }
