@@ -60,13 +60,18 @@ public class YourCommand extends AnnotatedCommand {
     }
 
     @Parameter(value = "your_parameter_2", requiredPlayer = true|false)
+    @RequiredPermission(permission = "yourplugin.command.test.param2")
     public void onParam2() {
         sendMessage("&bParameter 2")
     }
 }
 ```
 
-Simply specify the parameter you want in the **Parameter** annotation and if the sender must be a player to execute that subcommand.
+Simply specify the parameter you want in the **@Parameter** annotation and if the sender must be a player to execute that subcommand.
+
+You can also specify a permission for that parameter by adding the **@RequiredPermission(permission = "your_permission")** annotation.
+
+If you want to change the default no permission message, simple override the method **printNoPermission(String permission)**
 
 Basic will handle tab completion and usage message generation (this can be modified with setUsage(String)).
 
