@@ -31,6 +31,13 @@ ItemStack finalItem = new ItemCreator(Material.DIAMOND_SWORD)
 
 **Note**: You can also use the static method **ItemCreator.of(Material)** to start an item creation!
 
+You can also create and Item Spawn Egg from a given Entity Type by using the method **ItemCreator.ofEgg(EntityType)**
+
+Example:
+```java
+ItemStack zombieEgg = ItemCreator.ofEgg(EntityType.ZOMBIE).name("&2Zombie").make()
+```
+
 ## Potion Creation
 Here you will find how to create Custom Potion based on ItemCreator
 
