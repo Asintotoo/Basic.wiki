@@ -21,7 +21,7 @@ Here you will find how to include Basic in your Java Plugin in order to use all 
 ```
 **Note**: Replace "LATEST" with the latest release version avaiable [here](https://github.com/Asintotoo/Basic/releases)
 
-[![](https://jitpack.io/v/Asintotoo/Basic.svg)](https://jitpack.io/#Asintotoo/Basic)
+[![](https://jitpack.io/v/Asintotoo/Basic.svg)](https://github.com/Asintotoo/Basic/releases/latest)
 
 **Note**: Basic requires to be shaded in order to be used in your Minecraft Plugin, please include the following in your *pom.xml*
 ```xml
