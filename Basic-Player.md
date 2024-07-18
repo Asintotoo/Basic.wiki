@@ -17,6 +17,7 @@ basicPlayer.getIP() // Return player's ip address
 basicPlayer.kill() // Kill the player
 basicPlayer.ban(String reason) // Perma ban the player
 basicPlayer.respawn() // Respawn the player after 1 tick
+basicPlayer.player() // Get the original player (Useful if you want to use native Bukkit Methods)
 ...
 ```
 
