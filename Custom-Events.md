@@ -38,7 +38,7 @@ public class MyListener implements Listener {
    ...
 }
 ```
-**Note**: Make sure that you listener class has ONLY the No Args Constructor (ex. public MyListener() {} )
+**Note**: Make sure that your listener class has ONLY the No Args Constructor (ex. public MyListener() {} )
 
 **Advanced Note**: You can also specify the plugin you want to register the listener in just like this:
 ```java
