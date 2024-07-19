@@ -94,3 +94,5 @@ public class MyCommand extends BasicCommand {
 }
 ```
 **Note**: This only works for BasicCommand and AnnotatedCommand, Spigot's CommandExecutor will NOT work
+
+**Note**: Make sure that your command class has ONLY the No Args Constructor (ex. public MyCommand () {} )
