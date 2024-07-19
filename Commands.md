@@ -86,3 +86,11 @@ Also register the command in your _onPluginEnable()_ or _onEnable()_ method by u
 registerCommand(new BasicTestCommand());  // Register a Basic based command
 registerCommand("external", new ExternalCommand(this));   // Register a Non Basic based command (the command name is required in this case)
 ```
+**Note**: You can also use the **@AutoRegister** annotation to automatically register the command *(you still need to declare it in you plugin.yml)*
+```java
+@AutoRegister
+public class MyCommand extends BasicCommand {
+   ...
+}
+```
+**Note**: This only works for BasicCommand and AnnotatedCommand, Spigot's CommandExecutor will NOT work
