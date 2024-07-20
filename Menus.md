@@ -24,7 +24,7 @@ Button close = new Button(Material.BARRIER, ButtonType.CLOSE);
 A Menu Class is the class you have to extends in order to create you custom menu. When you create a custom class extending *Menu*, you must call in its constructor **super(menu_size, menu_title)** in order to create the proper inventory with the given size and title.
 All the menu creation process must be done inside the constructor (or in an outside methods that must be called in the constructor), to add a button to the menu just create you Button instance as shown before and then run the method *addButton(button, slot)*, this will place the item in the given slot of the menu.
 You can also link menus together using the *setPrevMenu(previus_menu)* method where previus_menu is another class which extends Menu.
-By default the menu is locked, meaning nothing can go inside or outside (unless a button ha ButtonType.UNLOCKED), you can add more complex actions by overriding the method *public void onClick(Player p, int slot)* in order to performe all the actions you want when clicked a specific slot. In addition, you can override the method *public void onClose(Player p)* to performe actions when the menu is closed.
+By default the menu is locked, meaning nothing can go inside or outside (unless a button ha ButtonType.UNLOCKED), you can add more complex actions by overriding the method **public void onClick(Player p, int slot)** in order to performe all the actions you want when clicked a specific slot. In addition, you can override the method **public void onClose(Player p)** to performe actions when the menu is closed.
 
 ```java
 public class TestMenu extends Menu {
