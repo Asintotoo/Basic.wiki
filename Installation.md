@@ -67,7 +67,7 @@ Here you will find how to include Basic in your Java Plugin in order to use all 
 ```
 
 **How to include with Gradle**
-```xml
+```kotlin
 dependencyResolutionManagement {
 	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
 	repositories {
@@ -81,5 +81,33 @@ dependencies {
 }
 ```
 **Note**: Replace "LATEST" with the latest release version avaiable [here](https://github.com/Asintotoo/Basic/releases)
+
+Make sure to shade Basic inside the final jar, to do so, add this to your *build.gradle*
+```kotlin
+plugins {
+    id 'java'
+    id 'com.github.johnrengelman.shadow' version "8.1.1"
+}
+
+
+shadowJar {
+        mustRunAfter(build)
+
+        dependencies {
+            include(dependency('com.github.Asintotoo:Basic:LATEST'))
+        }
+
+        // Remove the archive classifier suffix
+        archiveClassifier.set("")
+
+        // Relocate dependencies
+        relocate "com.asintoto.basic", "com.asintoto.libs.basic"
+        relocate "com.asintoto.colorlib", "com.asintoto.libs.colorlib"
+
+        // Remove unnecessary files from the jar
+        minimize()
+    }
+```
+Make sure to run the *shadowJar* task in order to produce the correct artifact
 
 [![](https://jitpack.io/v/Asintotoo/Basic.svg)](https://jitpack.io/#Asintotoo/Basic)
