@@ -51,12 +51,12 @@ Here you will find how to include Basic in your Java Plugin in order to use all 
                 <relocations>
                     <relocation>
                         <pattern>com.asintoto.colorlib</pattern>
-                        <shadedPattern>something.unique.lib.colorlib
+                        <shadedPattern>something.unique.libs.colorlib
                         </shadedPattern>
                     </relocation>
                     <relocation>
                         <pattern>com.asintoto.basic</pattern>
-                        <shadedPattern>something.unique.lib.basic
+                        <shadedPattern>something.unique.libs.basic
                         </shadedPattern>
                     </relocation>
                 </relocations>
@@ -101,8 +101,8 @@ shadowJar {
         archiveClassifier.set("")
 
         // Relocate dependencies
-        relocate "com.asintoto.basic", "com.asintoto.libs.basic"
-        relocate "com.asintoto.colorlib", "com.asintoto.libs.colorlib"
+        relocate "com.asintoto.basic", "something.unique.libs.basic"
+        relocate "com.asintoto.colorlib", "something.unique.libs.colorlib"
 
         // Remove unnecessary files from the jar
         minimize()
